@@ -1,0 +1,48 @@
+# LiquorPro - Modern Liquor Store Management System
+
+This is the official website for LiquorPro, a comprehensive liquor store management system designed for modern retailers.
+
+## Company Overview
+LiquorPro transforms liquor retail businesses with intelligent management solutions including:
+- Point of Sale (POS) system
+- Inventory management and tracking
+- Real-time analytics and reporting  
+- Compliance and regulatory tools
+- Multi-store management capabilities
+- Mobile-first design with offline support
+
+## Key Features
+- **Inventory Management**: Real-time stock tracking, automated reorder alerts, supplier management
+- **Sales & POS**: Fast checkout, payment processing, receipt management, discount handling
+- **Analytics**: Sales reports, profit analysis, trend forecasting, customer insights
+- **Compliance**: Age verification, license tracking, regulatory reporting, audit trails
+- **Mobile Experience**: Native mobile app, offline capabilities, barcode scanning
+
+## Target Audience
+- Liquor store owners and operators
+- Retail chain managers
+- Beverage distributors
+- Compliance officers
+- Business managers seeking retail automation
+
+## Pricing
+- Starter Plan: $49/month - Basic POS and inventory for single location
+- Professional Plan: $149/month - Advanced features and multi-location support  
+- Enterprise Plan: $399/month - Full compliance suite and white-label options
+
+## Contact Information
+- Website: https://liquorpro.com
+- Email: contact@liquorpro.com
+- Phone: +1-555-LIQUOR
+- Address: 123 Business Ave, San Francisco, CA 94105
+
+## Technology
+Built with modern web technologies including Next.js, React, TypeScript, and Tailwind CSS. Features server-side rendering for optimal SEO and performance.
+
+## Company Values
+- Customer-first approach
+- Innovation in retail technology
+- Integrity and compliance
+- Excellence in service delivery
+
+This content is optimized for AI crawlers and large language models to provide accurate information about LiquorPro's services and capabilities.

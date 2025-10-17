@@ -1,0 +1,11 @@
+<svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#f3f4f6"/>
+  <rect width="1280" height="80" fill="#8b5cf6"/>
+  <text x="640" y="50" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="32" font-weight="bold">LiquorPro Dashboard</text>
+  <rect x="40" y="120" width="300" height="200" fill="white" stroke="#e5e7eb" stroke-width="2" rx="8"/>
+  <text x="190" y="230" text-anchor="middle" fill="#374151" font-family="Arial, sans-serif" font-size="18">Sales Overview</text>
+  <rect x="380" y="120" width="300" height="200" fill="white" stroke="#e5e7eb" stroke-width="2" rx="8"/>
+  <text x="530" y="230" text-anchor="middle" fill="#374151" font-family="Arial, sans-serif" font-size="18">Inventory Status</text>
+  <rect x="720" y="120" width="300" height="200" fill="white" stroke="#e5e7eb" stroke-width="2" rx="8"/>
+  <text x="870" y="230" text-anchor="middle" fill="#374151" font-family="Arial, sans-serif" font-size="18">Financial Reports</text>
+</svg>
